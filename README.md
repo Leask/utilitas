@@ -27,7 +27,7 @@ Works in Node.js and modern browsers.
  | CODE_INTERPRETER | Object | {"type":"code_interpreter"} | 
  | FEATURE_ICONS | Object | {"audio":"🔊","deep-research":"🔍","fast":"⚡️","hearing":"👂","hidden":"🙈","image":"🎨","music":"🎵","reasoning":"🧠","structured":"📊","tools":"🧰","video":"🎬","vision":"👁️"} | 
  | FUNCTION | Object | {"type":"function"} | 
- | GEMINI_30_PRO_IMAGE | String | gemini-3-pro-image-preview | 
+ | GEMINI_30_PRO_IMAGE | String | gemini-3-pro-image | 
  | GEMINI_31_PRO | String | gemini-3.1-pro-preview | 
  | GEMINI_38_FLASH | String | gemini-3.8-flash | 
  | GEMINI_38_FLASH_TTS | String | gemini-3.8-flash-tts | 
